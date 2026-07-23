@@ -28,4 +28,4 @@ spec:
   type: service
   owner: devops
   lifecycle: experimental
-  project: EIC-DevOps
+  system: EIC-DevOps
